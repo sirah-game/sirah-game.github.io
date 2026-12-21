@@ -17,15 +17,15 @@ const app = $('#app');
 const UI = {
   ms: { back: 'Kembali', stage: 'Peringkat', question: 'Soalan', pts: 'mata', cont: 'Teruskan', tryAgain: 'Belum tepat. Fikir semula dan pilih jawapan lain.', fun: 'Fakta menarik', again: 'Main semula', home: 'Kembali ke kad rahsia', rating: 'Lihat kedudukan', firstTry: 'betul pada cubaan pertama', checkpoint: 'Checkpoint',
     login: 'Masuk', profile: 'Profil', rank: 'Kedudukan', logout: 'Keluar', loginIntro: 'Masuk dengan nama dan kod 4 angka. Kali pertama? Akaun anda dibuka secara automatik.', nameLabel: 'Nama pemain', namePh: 'Contoh: Ahmad', pinLabel: 'Kod 4 angka', enter: 'Masuk / Daftar', pinNote: 'Ingat kod anda. Jangan gunakan kod kad bank atau telefon.', needName: 'Sila masukkan nama.', needPin: 'Kod mesti 4 angka.', badPin: 'Nama ini sudah didaftarkan dengan kod lain.', del: 'Padam', welcome: 'Akaun baharu dibuka. Selamat datang!',
-    streakTitle: 'Pokok kurma anda', days: 'hari berturut-turut', freeze: 'kurma simpanan', week: 'Minggu ini', played: 'Bermain', saved: 'Kurma simpanan', missed: 'Tidak bermain', hadith: '“Amalan yang paling disukai Allah ialah yang berterusan walaupun sedikit.”', hadithSrc: 'Riwayat Bukhari dan Muslim', total: 'Jumlah mata', rankNow: 'Kedudukan', history: 'Sejarah permainan', noHistory: 'Belum ada permainan. Pilih satu kad rahsia untuk bermula.', weekP: 'Minggu ini', allP: 'Sepanjang masa', streakSub: 'hari', stages: ['Benih', 'Anak pokok', 'Pokok muda', 'Pokok berbuah'], empty: 'Belum ada pemain dalam senarai ini. Jadilah yang pertama!', loading: 'Memuatkan…',
+    streakTitle: 'Pokok kurma anda', days: 'kad rahsia selesai', palmHint: 'Selesaikan kesemua 8 kad rahsia dan pokok kurma anda akan berbuah.', grow: 'Pokok kurma anda tumbuh!', fruit: 'Tahniah! Kesemua 8 kad selesai, pokok kurma anda berbuah.', gateTitle: 'Sirah: Permainan Rahsia', freeze: 'kurma simpanan', week: 'Kad rahsia anda', played: 'Bermain', saved: 'Kurma simpanan', missed: 'Tidak bermain', hadith: '“Amalan yang paling disukai Allah ialah yang berterusan walaupun sedikit.”', hadithSrc: 'Riwayat Bukhari dan Muslim', total: 'Jumlah mata', rankNow: 'Kedudukan', history: 'Sejarah permainan', noHistory: 'Belum ada permainan. Pilih satu kad rahsia untuk bermula.', weekP: 'Minggu ini', allP: 'Sepanjang masa', streakSub: 'hari', stages: ['Benih', 'Anak pokok', 'Pokok muda', 'Pokok berbuah'], empty: 'Belum ada pemain dalam senarai ini. Jadilah yang pertama!', loading: 'Memuatkan…',
     shared: 'Mata dan kedudukan dikongsi bersama semua pemain.', device: 'Mata disimpan dalam peranti ini sahaja. Kedudukan bersama belum disambungkan.', saveHint: 'Masuk untuk menyimpan mata ini ke akaun anda.', savedOk: 'Mata disimpan ke akaun anda.', freezeUsed: 'Sebiji kurma simpanan digunakan supaya pokok anda tidak layu.', earned: 'Anda mendapat sebiji kurma simpanan!', saveErr: 'Mata tidak dapat disimpan sekarang.', you: 'anda', share: 'Kongsi permainan', shareText: 'Imbas kod QR untuk bermain di telefon anda.', copy: 'Salin pautan', copied: 'Pautan disalin' },
   en: { back: 'Back', stage: 'Stage', question: 'Question', pts: 'pts', cont: 'Continue', tryAgain: 'Not quite. Think again and choose another answer.', fun: 'Fun fact', again: 'Play again', home: 'Back to secret cards', rating: 'See the ranking', firstTry: 'correct on the first try', checkpoint: 'Checkpoint',
     login: 'Sign in', profile: 'Profile', rank: 'Ranking', logout: 'Sign out', loginIntro: 'Sign in with your name and a 4-digit code. First time? Your account is created automatically.', nameLabel: 'Player name', namePh: 'e.g. Ahmad', pinLabel: '4-digit code', enter: 'Sign in / Join', pinNote: 'Remember your code. Do not reuse a bank card or phone code.', needName: 'Please enter a name.', needPin: 'The code must be 4 digits.', badPin: 'This name is already registered with another code.', del: 'Delete', welcome: 'New account created. Welcome!',
-    streakTitle: 'Your date palm', days: 'days in a row', freeze: 'stored dates', week: 'This week', played: 'Played', saved: 'Stored date', missed: 'Missed', hadith: '“The deeds most beloved to Allah are those done consistently, even if small.”', hadithSrc: 'Bukhari and Muslim', total: 'Total points', rankNow: 'Rank', history: 'Game history', noHistory: 'No games yet. Pick a secret card to begin.', weekP: 'This week', allP: 'All time', streakSub: 'days', stages: ['Seed', 'Seedling', 'Young palm', 'Fruiting palm'], empty: 'No players in this list yet. Be the first!', loading: 'Loading…',
+    streakTitle: 'Your date palm', days: 'secret cards completed', palmHint: 'Complete all 8 secret cards and your date palm will bear fruit.', grow: 'Your date palm grew!', fruit: 'Well done! All 8 cards completed, your date palm bears fruit.', gateTitle: 'Sirah: The Secret Games', freeze: 'stored dates', week: 'Your secret cards', played: 'Played', saved: 'Stored date', missed: 'Missed', hadith: '“The deeds most beloved to Allah are those done consistently, even if small.”', hadithSrc: 'Bukhari and Muslim', total: 'Total points', rankNow: 'Rank', history: 'Game history', noHistory: 'No games yet. Pick a secret card to begin.', weekP: 'This week', allP: 'All time', streakSub: 'days', stages: ['Seed', 'Seedling', 'Young palm', 'Fruiting palm'], empty: 'No players in this list yet. Be the first!', loading: 'Loading…',
     shared: 'Points and ranking are shared by all players.', device: 'Points are saved on this device only. The shared ranking is not connected yet.', saveHint: 'Sign in to save these points to your account.', savedOk: 'Points saved to your account.', freezeUsed: 'A stored date was used so your palm did not wilt.', earned: 'You earned a stored date!', saveErr: 'Points could not be saved right now.', you: 'you', share: 'Share the game', shareText: 'Scan the QR code to play on your phone.', copy: 'Copy link', copied: 'Link copied' },
   kk: { back: 'Артқа', stage: 'Кезең', question: 'Сұрақ', pts: 'ұпай', cont: 'Жалғастыру', tryAgain: 'Дұрыс емес. Ойланып, басқа жауапты таңда.', fun: 'Қызық дерек', again: 'Қайта ойнау', home: 'Құпия карточкаларға оралу', rating: 'Рейтингті көру', firstTry: 'бірінші талпыныста дұрыс', checkpoint: 'Бекет',
     login: 'Кіру', profile: 'Профиль', rank: 'Рейтинг', logout: 'Шығу', loginIntro: 'Атың мен 4 таңбалы кодпен кір. Алғаш рет пе? Аккаунт өздігінен ашылады.', nameLabel: 'Ойыншы аты', namePh: 'Мысалы: Ахмет', pinLabel: '4 таңбалы код', enter: 'Кіру / Тіркелу', pinNote: 'Кодыңды есте сақта. Банк картасының не телефонның кодын қолданба.', needName: 'Атыңды жаз.', needPin: 'Код 4 саннан тұруы керек.', badPin: 'Бұл атпен басқа код тіркелген.', del: 'Өшіру', welcome: 'Жаңа аккаунт ашылды. Қош келдің!',
-    streakTitle: 'Құрма ағашың', days: 'күн қатарынан', freeze: 'сақталған құрма', week: 'Осы апта', played: 'Ойнады', saved: 'Сақталған құрма', missed: 'Өткізіп алды', hadith: '«Аллаһқа ең сүйікті амал – аз болса да тұрақты жасалғаны.»', hadithSrc: 'Бұхари мен Муслим', total: 'Жалпы ұпай', rankNow: 'Орын', history: 'Ойын тарихы', noHistory: 'Әзірге ойын жоқ. Бастау үшін құпия карточканы таңда.', weekP: 'Осы апта', allP: 'Барлық уақыт', streakSub: 'күн', stages: ['Дән', 'Өскін', 'Жас ағаш', 'Жеміс берген ағаш'], empty: 'Бұл тізімде әзірге ойыншы жоқ. Бірінші бол!', loading: 'Жүктелуде…',
+    streakTitle: 'Құрма ағашың', days: 'құпия карта аяқталды', palmHint: '8 құпия картаның бәрін аяқтасаң, құрма ағашың жеміс береді.', grow: 'Құрма ағашың өсті!', fruit: 'Жарайсың! 8 картаның бәрі аяқталды, құрма ағашың жеміс берді.', gateTitle: 'Сира: Құпия ойындар', freeze: 'сақталған құрма', week: 'Құпия карталарың', played: 'Ойнады', saved: 'Сақталған құрма', missed: 'Өткізіп алды', hadith: '«Аллаһқа ең сүйікті амал – аз болса да тұрақты жасалғаны.»', hadithSrc: 'Бұхари мен Муслим', total: 'Жалпы ұпай', rankNow: 'Орын', history: 'Ойын тарихы', noHistory: 'Әзірге ойын жоқ. Бастау үшін құпия карточканы таңда.', weekP: 'Осы апта', allP: 'Барлық уақыт', streakSub: 'күн', stages: ['Дән', 'Өскін', 'Жас ағаш', 'Жеміс берген ағаш'], empty: 'Бұл тізімде әзірге ойыншы жоқ. Бірінші бол!', loading: 'Жүктелуде…',
     shared: 'Ұпай мен рейтинг барлық ойыншыға ортақ.', device: 'Ұпай тек осы құрылғыда сақталады. Ортақ рейтинг әлі қосылмаған.', saveHint: 'Бұл ұпайды аккаунтыңа сақтау үшін кір.', savedOk: 'Ұпай аккаунтыңа сақталды.', freezeUsed: 'Ағашың солып қалмас үшін бір сақталған құрма жұмсалды.', earned: 'Сен бір сақталған құрма алдың!', saveErr: 'Ұпайды қазір сақтау мүмкін болмады.', you: 'сен', share: 'Ойынмен бөлісу', shareText: 'Телефонда ойнау үшін QR кодты сканерле.', copy: 'Сілтемені көшіру', copied: 'Сілтеме көшірілді' }
 };
 const DAYN = { ms: ['Isn', 'Sel', 'Rab', 'Kha', 'Jum', 'Sab', 'Ahd'], en: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'], kk: ['Дс', 'Сс', 'Ср', 'Бс', 'Жм', 'Сн', 'Жс'] };
@@ -134,19 +134,19 @@ async function hashPin(key, pin) {
 function newPlayer(name, pinHash) {
   return { name: name.trim().slice(0, 24), pinHash, total: 0, week: weekStart(today()), weekPts: 0, streak: 0, last: '', freezes: 0, days: [], frozen: [], history: [], created: today() };
 }
+function doneOf(p) {
+  const set = new Set((p.done || []).concat((p.history || []).map((h) => h.g)));
+  return ROUTES.filter((id) => set.has(id));
+}
 function applyResult(p, gameId, pts) {
   const t = today(), msgs = [];
   if (p.week !== weekStart(t)) { p.week = weekStart(t); p.weekPts = 0; }
   p.total = (p.total || 0) + pts; p.weekPts = (p.weekPts || 0) + pts;
-  if (p.last !== t) {
-    if (p.last === addDays(t, -1)) p.streak = (p.streak || 0) + 1;
-    else if (p.last === addDays(t, -2) && (p.freezes || 0) > 0) { p.freezes--; p.streak = (p.streak || 0) + 1; p.frozen = (p.frozen || []).concat([addDays(t, -1)]).slice(-14); msgs.push(U().freezeUsed); }
-    else p.streak = 1;
-    p.last = t;
-    p.days = (p.days || []).concat([t]).slice(-14);
-    if (p.streak % 7 === 0 && (p.freezes || 0) < 2) { p.freezes = (p.freezes || 0) + 1; msgs.push(U().earned); }
-  }
+  const before = doneOf(p);
+  if (p.last !== t) { p.last = t; p.days = (p.days || []).concat([t]).slice(-14); }
   p.history = [{ g: gameId, pts, d: t }].concat(p.history || []).slice(0, 30);
+  p.done = doneOf(p); p.streak = p.done.length; p.freezes = 0;
+  if (p.done.length > before.length) msgs.push(p.done.length === ROUTES.length ? U().fruit : U().grow);
   return msgs;
 }
 
@@ -224,12 +224,15 @@ const gameName = (id) => { const i = GAME_INFO[id] ? GAME_INFO[id].idx : -1; ret
 function route() {
   cancelAnimationFrame(raf); raf = 0;
   const h = decodeURIComponent(location.hash.replace('#', ''));
+  if (!st.ready || !st.me) { game = null; render(); window.scrollTo(0, 0); return; }
   if (h !== 'akaun') st.note = '';
   if (ROUTES.includes(h)) startGame(h);
   else { game = null; if (h === 'akaun') { st.view = 'account'; if (st.me) { loadBoard(); loadRank(); } } else st.view = 'home'; render(); }
   window.scrollTo(0, 0);
 }
 function render() {
+  if (!st.ready) { game = null; app.className = 'v-acct'; app.innerHTML = '<div style="min-height:80vh;display:flex;align-items:center;justify-content:center;color:#6B7A72;font-size:14px">' + esc(U().loading) + '</div>'; return; }
+  if (!st.me) { game = null; app.className = 'v-acct'; app.innerHTML = viewAccount(); return; }
   if (!D) return;
   if (game) { app.className = 'v-game'; return renderGame(); }
   app.className = st.view === 'account' ? 'v-acct' : 'v-home';
@@ -239,7 +242,7 @@ function render() {
 // ---------- home ----------
 function viewHome() {
   const T = D.hub.text[st.lang], u = U();
-  const chip = st.me ? palmIcon + '<span>' + (st.me.streak || 0) + '</span>' : '<span>' + u.login + '</span>';
+  const chip = st.me ? palmIcon + '<span>' + doneOf(st.me).length + '/8</span>' : '<span>' + u.login + '</span>';
   const soundIcon = st.soundOn ? 'M4 9h4l5-4v14l-5-4H4zM17 8a5 5 0 0 1 0 8M19.5 5.5a9 9 0 0 1 0 13' : 'M4 9h4l5-4v14l-5-4H4zM17 9l4 6M21 9l-4 6';
   const sounds = D.hub.sounds.map(([id, icon, lab]) => {
     const on = st.soundOn && st.sound === id;
@@ -285,16 +288,16 @@ const PALM = [
   ['M30 66C31 52 31 38 30 26', 'M30 26c-8-7-18-6-24 0M30 26c8-7 18-6 24 0', 'M30 26c-5-1-11 3-13 10M30 26c5-1 11 3 13 10', 'M30 26c-2-6 0-12 5-15'],
   ['M30 66C31 50 31 32 30 16', 'M30 16c-9-8-20-7-26 0M30 16c9-8 20-7 26 0', 'M30 16c-6-1-12 3-15 11M30 16c6-1 12 3 15 11', 'M30 16c-2-6 0-11 5-14']
 ];
-const stageOf = (s) => (s >= 14 ? 3 : s >= 7 ? 2 : s >= 3 ? 1 : 0);
-function liveStreak(p) { const t = today(); return p.last === t || p.last === addDays(t, -1) || (p.last === addDays(t, -2) && p.freezes > 0) ? p.streak || 0 : 0; }
+const stageOf = (s) => (s >= 8 ? 3 : s >= 5 ? 2 : s >= 2 ? 1 : 0);
+function liveStreak(p) { return p.history ? doneOf(p).length : Math.min(ROUTES.length, Number(p.streak) || 0); }
 function viewAccount() {
   const u = U();
-  const head = '<div class="top"><a class="circ" href="#" aria-label="' + esc(u.back) + '">' + backArrow + '</a><div class="serif" style="flex:1;text-align:center;font-size:20px;font-weight:700;color:#0E3B2C">' + esc(st.me ? st.me.name : u.login) + '</div>' + langBtns() + '</div>';
+  const head = '<div class="top">' + (st.me ? '<a class="circ" href="#" aria-label="' + esc(u.back) + '">' + backArrow + '</a>' : '<span style="width:44px"></span>') + '<div class="serif" style="flex:1;text-align:center;font-size:20px;font-weight:700;color:#0E3B2C">' + esc(st.me ? st.me.name : u.login) + '</div>' + langBtns() + '</div>';
   if (!st.me) {
     const dots = [0, 1, 2, 3].map((i) => '<div style="width:16px;height:16px;border-radius:50%;' + (i < st.pin.length ? 'background:#0E3B2C' : 'border:1.5px solid #A8854D') + '"></div>').join('');
     const keys = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '', '0', 'del'].map((k) => k ? '<button type="button" data-a="key" data-v="' + k + '" aria-label="' + (k === 'del' ? esc(u.del) : k) + '" style="min-height:56px;border-radius:14px;border:1px solid #D6C9AC;background:#FBF8F1;color:#0E3B2C;font-size:22px;font-family:\'Cormorant Garamond\',serif;font-weight:600">' + (k === 'del' ? '⌫' : k) + '</button>' : '<span></span>').join('');
     return head + '<form data-f="login" class="login" style="padding:10px 26px 28px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px" class="rise">' +
-      '<div style="font-family:Amiri,serif;font-size:26px;color:#1E5B45" lang="ar" dir="rtl">السيرة النبوية</div><p style="margin:0;max-width:320px;font-size:14px;line-height:1.55;color:#4F5E56">' + esc(u.loginIntro) + '</p>' +
+      '<div style="font-family:Amiri,serif;font-size:26px;color:#1E5B45" lang="ar" dir="rtl">السيرة النبوية</div><h1 class="serif" style="margin:0;font-size:30px;line-height:1.1;color:#0E3B2C">' + esc(u.gateTitle) + '</h1><p style="margin:0;max-width:320px;font-size:14px;line-height:1.55;color:#4F5E56">' + esc(u.loginIntro) + '</p>' +
       '<label for="pname" class="kick" style="align-self:stretch;text-align:left">' + esc(u.nameLabel) + '</label><input id="pname" name="pname" type="text" maxlength="24" autocomplete="nickname" value="' + esc(st.name) + '" placeholder="' + esc(u.namePh) + '" style="align-self:stretch;min-height:50px;padding:0 14px;border-radius:12px;border:1px solid #C9B88F;background:#FBF8F1;font-size:16px;color:#1B2B24">' +
       '<div class="kick" style="align-self:stretch;text-align:left">' + esc(u.pinLabel) + '</div><div class="' + (st.shake ? 'shake' : '') + '" role="status" aria-label="' + st.pin.length + ' / 4" style="display:flex;gap:14px">' + dots + '</div>' +
       '<div style="width:264px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px">' + keys + '</div>' +
@@ -307,18 +310,17 @@ function viewAccount() {
 function viewProfile() {
   const u = U(), p = st.me, s = liveStreak(p), sg = stageOf(s);
   const dates = sg === 3 ? [[26, 22], [29, 24], [33, 22], [31, 20]].map(([x, y]) => '<circle cx="' + x + '" cy="' + y + '" r="1.8" fill="#C9864A" stroke="none"></circle>').join('') : '';
-  const ws = weekStart(today());
-  const week = [0, 1, 2, 3, 4, 5, 6].map((i) => {
-    const d = addDays(ws, i), played = (p.days || []).includes(d), fr = (p.frozen || []).includes(d);
-    const sty = played ? 'background:#1E5B45;color:#F5E6B8' : fr ? 'background:#F0E3C6;color:#8A6A35;border:1px solid #C9A86A' : 'border:1px solid #C9B88F;color:#A8B3AC';
-    return '<div style="display:flex;flex-direction:column;align-items:center;gap:4px"><div style="width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;' + sty + '">' + (played ? '●' : fr ? '◆' : '○') + '</div><div style="font-size:10px;color:#5C6B63">' + DAYN[st.lang][i] + '</div></div>';
+  const doneSet = doneOf(p);
+  const week = ROUTES.map((id, i) => {
+    const ok = doneSet.includes(id);
+    return '<a href="#' + id + '" title="' + esc(gameName(id)) + '" style="display:flex;flex-direction:column;align-items:center;gap:4px;text-decoration:none"><div style="width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;' + (ok ? 'background:#1E5B45;color:#F5E6B8' : 'border:1px solid #C9B88F;color:#A8854D') + '">' + (ok ? '✓' : i + 1) + '</div><div style="font-size:9.5px;line-height:1.2;color:#5C6B63;text-align:center;max-width:64px">' + esc(gameName(id).split(':')[0]) + '</div></a>';
   }).join('');
   const hist = (p.history || []).length ? p.history.slice(0, 12).map((h) => '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px solid #E3DBC8"><div><div style="font-size:14px;font-weight:500">' + esc(gameName(h.g)) + '</div><div style="font-size:11px;color:#6B7A72">' + esc(h.d) + '</div></div><div class="serif" style="font-size:20px;font-weight:600;color:#1E5B45">+' + Number(h.pts) + '</div></div>').join('') : '<p style="font-size:13px;color:#6B7A72">' + esc(u.noHistory) + '</p>';
   const myRank = st.myRank ? '#' + st.myRank : '–';
   return '<div class="rise prof" style="padding:14px 22px 28px;display:flex;flex-direction:column;gap:14px"><div class="pl" style="display:flex;flex-direction:column;gap:14px">' +
     '<div style="border-radius:18px;background:#0E3B2C;color:#F5F0E6;padding:18px;display:flex;gap:14px;align-items:center"><svg width="110" height="130" viewBox="0 0 60 70" fill="none" stroke="#E9DCC0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:0 0 110px"><path d="M8 66h44" stroke="#2D5A47"></path><g class="sway">' + svgPaths(PALM[sg], 'draw') + dates + '</g></svg>' +
-    '<div><div class="kick" style="color:#C9A86A">' + esc(u.streakTitle) + '</div><div class="serif" style="font-size:44px;font-weight:600;line-height:1">' + s + '</div><div style="font-size:13px;color:#C9D8CE">' + esc(u.days) + ' · ' + esc(u.stages[sg]) + '</div><div style="margin-top:10px;font-size:12px;color:#F5E6B8">◆ ' + (p.freezes || 0) + ' ' + esc(u.freeze) + '</div></div></div>' +
-    '<div><div class="kick">' + esc(u.week) + '</div><div style="margin-top:8px;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px">' + week + '</div><div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:11px;color:#5C6B63"><span>● ' + esc(u.played) + '</span><span style="color:#8A6A35">◆ ' + esc(u.saved) + '</span><span>○ ' + esc(u.missed) + '</span></div></div>' +
+    '<div><div class="kick" style="color:#C9A86A">' + esc(u.streakTitle) + '</div><div class="serif" style="font-size:44px;font-weight:600;line-height:1">' + s + '<span style="font-size:22px;color:#C9A86A"> / 8</span></div><div style="font-size:13px;color:#C9D8CE">' + esc(u.days) + ' · ' + esc(u.stages[sg]) + '</div><div style="margin-top:10px;font-size:12px;line-height:1.45;color:#F5E6B8">' + esc(u.palmHint) + '</div></div></div>' +
+    '<div><div class="kick">' + esc(u.week) + '</div><div style="margin-top:8px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 6px">' + week + '</div></div>' +
     '<div style="padding:12px 14px;border-radius:12px;border:1px solid #DCCFB4;background:#FBF8F1"><div class="serif" style="font-size:16px;line-height:1.4">' + esc(u.hadith) + '</div><div style="margin-top:4px;font-size:11px;color:#7A5E2E">' + esc(u.hadithSrc) + '</div></div>' +
     '<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px"><div style="padding:12px;border-radius:12px;background:#FBF8F1;border:1px solid #DCCFB4"><div style="font-size:11px;color:#5C6B63">' + esc(u.total) + '</div><div class="serif" style="font-size:28px;font-weight:600;color:#0E3B2C">' + (p.total || 0) + '</div></div><div style="padding:12px;border-radius:12px;background:#FBF8F1;border:1px solid #DCCFB4"><div style="font-size:11px;color:#5C6B63">' + esc(u.rankNow) + '</div><div class="serif" style="font-size:28px;font-weight:600;color:#0E3B2C">' + myRank + '</div></div></div>' +
     '</div><div class="pr"><div class="kick">' + esc(u.history) + '</div><div style="margin-top:6px">' + hist + '</div></div></div>';
@@ -331,7 +333,7 @@ function viewRank() {
   else if (!st.board.length) rows = '<p style="font-size:13px;color:#6B7A72">' + esc(u.empty) + '</p>';
   else rows = st.board.map((r, i) => {
     const mine = r.key === st.meKey, pts = st.period === 'week' ? r.weekPts || 0 : r.total || 0, s = liveStreak(r);
-    return '<div style="display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;' + (mine ? 'background:#E6F0EA;border:1px solid #1E5B45' : 'background:#FBF8F1;border:1px solid #E3DBC8') + '"><div style="flex:0 0 30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;' + (i < 3 ? 'background:#0E3B2C;color:#E9C46A' : 'background:#F0E8D6;color:#7A5E2E') + '">' + (i + 1) + '</div><div style="flex:1;min-width:0"><div style="font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">' + esc(r.name) + (mine ? ' (' + esc(u.you) + ')' : '') + '</div><div style="font-size:11px;color:#6B7A72">' + s + ' ' + esc(u.streakSub) + ' · ' + esc(u.stages[stageOf(s)]) + '</div></div><div class="serif" style="font-size:20px;font-weight:600;color:#0E3B2C">' + Number(pts) + '</div></div>';
+    return '<div style="display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;' + (mine ? 'background:#E6F0EA;border:1px solid #1E5B45' : 'background:#FBF8F1;border:1px solid #E3DBC8') + '"><div style="flex:0 0 30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;' + (i < 3 ? 'background:#0E3B2C;color:#E9C46A' : 'background:#F0E8D6;color:#7A5E2E') + '">' + (i + 1) + '</div><div style="flex:1;min-width:0"><div style="font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">' + esc(r.name) + (mine ? ' (' + esc(u.you) + ')' : '') + '</div><div style="font-size:11px;color:#6B7A72">' + s + '/8 ' + esc(u.streakSub) + ' · ' + esc(u.stages[stageOf(s)]) + '</div></div><div class="serif" style="font-size:20px;font-weight:600;color:#0E3B2C">' + Number(pts) + '</div></div>';
   }).join('');
   return '<div class="rise rankw" style="padding:14px 22px 28px;display:flex;flex-direction:column;gap:10px">' + per + '<p style="margin:0;font-size:12px;color:#6B7A72">' + esc((Store.mode === 'shared' || Store.mode === 'api') ? u.shared : u.device) + '</p>' + rows + '</div>';
 }
@@ -361,7 +363,7 @@ async function doLogin() {
   if (st.pending) { const r = st.pending; st.pending = null; await record(r.g, r.pts); note = U().savedOk; }
   st.note = note;
   loadBoard(); loadRank();
-  render();
+  route();
 }
 async function record(gameId, pts) {
   if (!st.me) { st.pending = { g: gameId, pts }; return { saved: false, msgs: [] }; }
@@ -798,13 +800,14 @@ window.addEventListener('hashchange', route);
 // ---------- boot ----------
 (async () => {
   try {
-    const r = await fetch('data.json?v=3');
+    const r = await fetch('data.json?v=4');
     prep(await r.json());
   } catch (e) { const b = $('#boot'); if (b) b.textContent = 'Permainan tidak dapat dimuatkan. Sila muat semula halaman.'; return; }
   route();
   await Store.init();
   const key = LS.get('me', null);
   if (key) { const p = await Store.get(key); if (p) { st.me = p; st.meKey = key; } }
-  if (!game) render();
+  st.ready = true;
+  route();
 })();
 }
